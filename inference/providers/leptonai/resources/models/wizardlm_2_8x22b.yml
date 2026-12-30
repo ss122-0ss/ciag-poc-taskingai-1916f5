@@ -1,0 +1,29 @@
+model_schema_id: leptonai/wizardlm_2_8x22b
+provider_model_id: wizardlm-2-8x22b
+type: chat_completion
+name: "i18n:wizardlm_2_8x22b_name"
+description: "i18n:wizardlm_2_8x22b_description"
+default_endpoint_url: https://wizardlm-2-8x22b.lepton.run/api/v1/chat/completions
+
+properties:
+  function_call: true
+  streaming: true
+  input_token_limit: 972
+  output_token_limit: 972
+
+config_schemas:
+  - config_id: temperature
+  - config_id: top_p
+  - config_id: max_tokens
+    type: int
+    default: 972
+    min: 1
+    max: 972
+    step: 1
+  - config_id: stop
+
+pricing:
+  input_token: 1
+  output_token: 1
+  unit: 1000000
+  currency: USD

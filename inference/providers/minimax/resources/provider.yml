@@ -1,0 +1,25 @@
+provider_id: minimax
+name: "i18n:minimax_name"
+description: "i18n:minimax_description"
+updated_timestamp: 1713862809
+
+default_credential_verification_model_type: chat_completion
+default_credential_verification_provider_model_id: abab5.5-chat
+pass_provider_level_credential_check: false
+
+credentials_schema:
+  type: object
+  properties:
+    MINIMAX_API_KEY:
+      type: string
+      description: "i18n:minimax_api_key_description"
+      secret: true
+  required:
+    - MINIMAX_API_KEY
+
+
+resources:
+  taskingai_documentation_url: "https://docs.tasking.ai/docs/integration/models/language_models/minimax"
+  official_site_url: "https://www.minimaxi.com/"
+  official_pricing_url: "https://www.minimaxi.com/document/price"
+  official_credentials_url: "https://www.minimaxi.com/user-center/basic-information/interface-key"
